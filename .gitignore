@@ -1,0 +1,52 @@
+# Files and directories created by pub
+.dart_tool/
+.packages
+
+# Pubspec overrides
+pubspec_overrides.yaml
+
+# Agents
+.dart_skills/
+.agents/
+.claude/
+.gemini/
+.cursor/
+.vscode/mcp.json
+.codex/
+.mcp.json
+
+# Serverpod Cloud CLI
+.scloud/
+
+# Serverpod App Studio: this machine's preview address and screenshots
+.appstudio/preview.json
+.appstudio/screenshots/
+
+# Local development and generated files
+.config/
+.dart_tool/
+**/.dart_tool/
+**/build/
+**/.packages
+**/pubspec_overrides.yaml
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/secrets/
+**/credentials.json
+**/service-account*.json
+
+# Serverpod local credentials
+**/config/passwords.yaml
+**/config/development.yaml
+**/config/staging.yaml
+**/config/production.yaml
+
+# IDE and operating-system files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
